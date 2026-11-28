@@ -10,9 +10,11 @@ redirect_from:
 
 **Current**
 
-- *April 2025 - Current* - Senior Software Engineer at [Berkshire Grey](https://www.berkshiregrey.com/) working on robot learning for bimanipulation robotic arms 
+- *August 2026 - Current* - Research Scientist, Dexterous Manipulation and Robot Learning at [LILA Sciences](https://www.lila.ai/) 
 
 **Previous**
+
+- *April 2025 - August 2026* - Senior Software Engineer at [Berkshire Grey](https://www.berkshiregrey.com/) working on robot learning for bimanipulation robotic arms 
 
 - *2020 - 2025* - Recent PhD grad in [Computer Science](https://engineering.tufts.edu/cs/) advised by [Prof. Jivko Sinapov](https://www.eecs.tufts.edu/~jsinapov/).
 
